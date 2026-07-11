@@ -1,4 +1,4 @@
-https://media.geeksforgeeks.org/wp-content/uploads/20250909111620289187/jdbc.webp
+<img width="781" height="378" alt="image" src="https://github.com/user-attachments/assets/15277cbb-7456-4360-bdea-cb146bd28661" />
 
 employee_management_system_JDBC
 
