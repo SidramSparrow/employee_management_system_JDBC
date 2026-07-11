@@ -1,4 +1,4 @@
-<img width="781" height="378" alt="image" src="https://github.com/user-attachments/assets/15277cbb-7456-4360-bdea-cb146bd28661" />
+<img width="390" height="185" alt="image" src="https://github.com/user-attachments/assets/15277cbb-7456-4360-bdea-cb146bd28661" />
 
 employee_management_system_JDBC
 
